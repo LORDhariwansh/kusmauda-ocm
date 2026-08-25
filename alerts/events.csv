@@ -1,0 +1,4 @@
+Event,Timestamp,Zone,Stage,Status,HotArea,Growth,ThermalChange,Screenshot
+1,2026-08-24 19:28:34,Coal Stockyard - Zone 1,3,CRITICAL ALERT,27,1.53,16.00,alerts/event_1_stage_3_20260824_192834.jpg
+2,2026-08-24 19:28:50,Coal Stockyard - Zone 1,3,CRITICAL ALERT,27,1.53,16.00,alerts/event_2_stage_3_20260824_192850.jpg
+3,2026-08-24 19:28:58,Coal Stockyard - Zone 1,3,CRITICAL ALERT,27,1.53,16.00,alerts/event_3_stage_3_20260824_192858.jpg
